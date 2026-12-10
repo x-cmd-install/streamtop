@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1454,
       "digest": "sha256:36eef23f90f6c104a040f4613b71dae61a5f2ec9de75adb39c4d3d66d337c5de",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-06T20:18:43Z",
       "updated_at": "2026-12-06T20:18:44Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.9.0/SHA256SUMS"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4743795,
       "digest": "sha256:edcfad0be29feeb964d263c6471cd68c160b5e583548c3429daa5d95be8e4587",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-06T20:18:43Z",
       "updated_at": "2026-12-06T20:18:44Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.9.0/streamtop-aarch64-unknown-linux-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4741614,
       "digest": "sha256:9a1254a618383ad0b20ac3ed3bcd3b6bf0e0b482fde51b2280eb7ecf170aa515",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T20:18:43Z",
       "updated_at": "2026-12-06T20:18:44Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.9.0/streamtop-linux-aarch64-1.9.0.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4758982,
       "digest": "sha256:fb897d8625456325acdd795a7a9299d82a4f06f363fd87df4f9e91588ce86978",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T20:18:44Z",
       "updated_at": "2026-12-06T20:18:45Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.9.0/streamtop-linux-aarch64-musl-1.9.0.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5095682,
       "digest": "sha256:87fd39af35ab558ee6ec6cb48b60d78492e95bccc0f5bf7edec4e3c2e03ce178",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-06T20:18:44Z",
       "updated_at": "2026-12-06T20:18:45Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.9.0/streamtop-linux-x86_64-1.9.0.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5183729,
       "digest": "sha256:2f299a997d1a6f4dae2b36f0c3d5fc6ffddbcc50e6c34ccf80b918e2644bec6b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T20:18:44Z",
       "updated_at": "2026-12-06T20:18:45Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.9.0/streamtop-linux-x86_64-musl-1.9.0.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4510195,
       "digest": "sha256:e8ed069025052104cb0cfdb9ef2962de470d882b4a44b10693bdb0f2a27fe5b2",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T20:18:44Z",
       "updated_at": "2026-12-06T20:18:45Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.9.0/streamtop-macos-aarch64-1.9.0.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 4854862,
       "digest": "sha256:19ccf86bb1ac22c3240d9b236e03a5b0c7cd0cefc5cd88ec8df50cf0496a0089",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T20:18:45Z",
       "updated_at": "2026-12-06T20:18:45Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.9.0/streamtop-macos-x86_64-1.9.0.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5061725,
       "digest": "sha256:0ae0cf83bbe20fbc03f6c89fdb8a1eebb7b44937e5136e50c5cb447fdf9b11a3",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-06T20:18:45Z",
       "updated_at": "2026-12-06T20:18:46Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.9.0/streamtop-windows-x86_64-1.9.0.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 5046975,
       "digest": "sha256:b32099977969b3232e94e35aa239c72c589343e33de34c66bb530e5ffd75a0ae",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-06T20:18:45Z",
       "updated_at": "2026-12-06T20:18:46Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.9.0/streamtop-x86_64-pc-windows-msvc.zip"
