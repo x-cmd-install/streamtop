@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5107300,
       "digest": "sha256:f33c317c23387511e6106e0ec446faee96492f317d2bb7b46ea9612b89ed98b2",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-10T17:15:24Z",
       "updated_at": "2026-12-10T17:15:24Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.10.0/streamtop-linux-x86_64-1.10.0.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5070428,
       "digest": "sha256:e6109ca7f9e47433e60bf47d5bf2ed0ee09d4e8434cac6279e66b6ddc8d131c1",
-      "download_count": 10,
+      "download_count": 15,
       "created_at": "2026-12-10T17:15:25Z",
       "updated_at": "2026-12-10T17:15:26Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.10.0/streamtop-windows-x86_64-1.10.0.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 5091838,
       "digest": "sha256:e9c4b212366fda74880f7210504ba7e461774eeb95559c2361d712f1f0e4e8a1",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-10T17:15:26Z",
       "updated_at": "2026-12-10T17:15:26Z",
       "browser_download_url": "https://github.com/Jorji49/streamtop/releases/download/v1.10.0/streamtop-x86_64-unknown-linux-gnu.tar.gz"
