@@ -38,7 +38,7 @@ Total: **33,623** lines of code across **112** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 133 · **Forks**: 4 · **Open issues**: 2 · **Contributors**: 2
+- **Stars**: 135 · **Forks**: 4 · **Open issues**: 2 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **33,623** lines of code across **112** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 2 | 0 | 0 | 0 | 25 |
-| last60d | 2026-10-19 | 8 | 4 | 0 | 0 | 0 | 80 |
-| 90d | 2026-09-19 | 10 | 6 | 0 | 0 | 0 | 93 |
-| last180d | 2026-06-21 | 24 | 6 | 0 | 2 | 0 | 215 |
-| 360d | 2025-12-23 | 24 | 6 | 0 | 2 | 0 | 215 |
-| last720d | 2024-12-28 | 24 | 6 | 0 | 2 | 0 | 220 |
+| 30d | 2026-11-19 | 2 | 2 | 0 | 0 | 0 | 25 |
+| last60d | 2026-10-20 | 8 | 4 | 0 | 0 | 0 | 80 |
+| 90d | 2026-09-20 | 10 | 6 | 0 | 0 | 0 | 93 |
+| last180d | 2026-06-22 | 24 | 6 | 0 | 2 | 0 | 215 |
+| 360d | 2025-12-24 | 24 | 6 | 0 | 2 | 0 | 215 |
+| last720d | 2024-12-29 | 24 | 6 | 0 | 2 | 0 | 220 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for streamtop lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:10:03Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:58:29Z._
