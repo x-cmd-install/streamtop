@@ -48,12 +48,12 @@ Total: **33,623** lines of code across **112** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 2 | 0 | 0 | 0 | 18 |
-| last60d | 2026-10-29 | 7 | 4 | 0 | 0 | 0 | 32 |
-| 90d | 2026-09-29 | 9 | 6 | 0 | 0 | 0 | 88 |
-| last180d | 2026-07-01 | 24 | 6 | 0 | 2 | 0 | 215 |
-| 360d | 2026-01-02 | 24 | 6 | 0 | 2 | 0 | 215 |
-| last720d | 2025-01-07 | 24 | 6 | 0 | 2 | 0 | 220 |
+| 30d | 2026-11-29 | 2 | 2 | 0 | 0 | 0 | 18 |
+| last60d | 2026-10-30 | 7 | 4 | 0 | 0 | 0 | 32 |
+| 90d | 2026-09-30 | 9 | 6 | 0 | 0 | 0 | 88 |
+| last180d | 2026-07-02 | 24 | 6 | 0 | 2 | 0 | 215 |
+| 360d | 2026-01-03 | 24 | 6 | 0 | 2 | 0 | 215 |
+| last720d | 2025-01-08 | 24 | 6 | 0 | 2 | 0 | 220 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for streamtop lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:27:44Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:42:05Z._
